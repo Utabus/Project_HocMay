@@ -31,13 +31,12 @@ DoAn_HocMay/
 ├── image/                           # 16 biểu đồ trích xuất từ thực nghiệm
 ├── code/
 │   └── CreditRisk_Analysis.ipynb    # Notebook mã nguồn thực nghiệm & phân tích
-├── CreditRisk_Analysis.ipynb        # Bản sao notebook thực nghiệm ở thư mục gốc
 ├── Proposal.docx                    # Đề xuất đồ án
-├── Proposal_NHOM_1.docx             # Bản gốc đề xuất của Nhóm 1
 ├── Milestone.ipynb                  # Báo cáo tiến độ (Mục 0–7)
 ├── Milestone.html                   # Bản xuất HTML của Milestone
 ├── Presentation.ipynb               # Slide thuyết trình đồ án
 ├── Presentation.html                # Bản xuất HTML của Presentation
+├── Presentation.pptx                # Slide PowerPoint (10 slide, có ghi chú thuyết trình)
 ├── Report.ipynb                     # Báo cáo hoàn chỉnh (Mục 0–15)
 └── Report.html                      # Bản xuất HTML của Report
 ```
@@ -77,7 +76,7 @@ DoAn_HocMay/
    ```
 2. Chạy lại toàn bộ notebook thực nghiệm:
    ```bash
-   jupyter nbconvert --to notebook --execute --inplace CreditRisk_Analysis.ipynb
+   jupyter nbconvert --to notebook --execute --inplace code/CreditRisk_Analysis.ipynb
    ```
 3. Xuất các tài liệu sang HTML:
    ```bash
