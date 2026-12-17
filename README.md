@@ -36,7 +36,8 @@ DoAn_HocMay/
 ├── Milestone.html                   # Bản xuất HTML của Milestone
 ├── Presentation.ipynb               # Slide thuyết trình đồ án
 ├── Presentation.html                # Bản xuất HTML của Presentation
-├── Presentation.pptx                # Slide PowerPoint (10 slide, có ghi chú thuyết trình)
+├── Presentation.pptx                # Slide PowerPoint (12 slide, có ghi chú thuyết trình)
+├── Presentation_Script.docx         # Kịch bản thuyết trình (~10 phút) và câu hỏi có thể gặp
 ├── Report.ipynb                     # Báo cáo hoàn chỉnh (Mục 0–15)
 └── Report.html                      # Bản xuất HTML của Report
 ```
